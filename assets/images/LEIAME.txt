@@ -1,0 +1,5 @@
+Fotos a adicionar na secao Craftsmanship (mesma proporcao das imagens do carro: 16:9 desktop, 2:3 mobile):
+interior-cockpit.jpg
+interior-seats.jpg
+interior-wheel.jpg
+interior-dash.jpg
